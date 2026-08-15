@@ -86,10 +86,9 @@ Uma das minhas principais áreas de atuação é o desenvolvimento e integraçã
 
 ---
 
-## 🔥 Atividade
+## 📈 Atividade no GitHub
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YureEloe&theme=tokyonight&hide_border=true)
-
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=YureEloe&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 ---
 
 ## 🚀 O que você encontrará por aqui
