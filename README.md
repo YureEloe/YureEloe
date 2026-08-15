@@ -74,7 +74,7 @@ Uma das minhas principais áreas de atuação é o desenvolvimento e integraçã
 
 ## 📊 Linguagens mais utilizadas
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YureEloe\&layout=donut\&langs_count=8\&theme=tokyonight\&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=YureEloe&layout=donut&langs_count=8&theme=tokyonight&hide_border=true)
 
 > Estatísticas baseadas nos meus repositórios públicos do GitHub.
 
@@ -82,13 +82,13 @@ Uma das minhas principais áreas de atuação é o desenvolvimento e integraçã
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YureEloe\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)
+![Yure's GitHub stats](https://github-stats-extended.vercel.app/api?username=YureEloe&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
 ---
 
 ## 🔥 Atividade
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YureEloe\&theme=tokyonight\&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=YureEloe&theme=tokyonight&hide_border=true)
 
 ---
 
