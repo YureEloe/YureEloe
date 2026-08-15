@@ -86,10 +86,7 @@ Uma das minhas principais áreas de atuação é o desenvolvimento e integraçã
 
 ---
 
-## 📈 Atividade no GitHub
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=YureEloe&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
----
 
 ## 🚀 O que você encontrará por aqui
 
